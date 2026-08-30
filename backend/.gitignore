@@ -1,0 +1,9 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!target/classes/archetype-resources/pom.xml
+.mvn/
+.classpath
+.project
+.settings/
+.factorypath
+*.log
